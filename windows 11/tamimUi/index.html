@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TamimUI - Desktop Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Desktop Area -->
+  <div id="desktop">
+    <div class="desktop-icon" onclick="openApp('File Manager')">
+      <div class="icon-box">📁</div>
+      <span>Files</span>
+    </div>
+    <div class="desktop-icon" onclick="openApp('Terminal')">
+      <div class="icon-box">⌨️</div>
+      <span>Terminal</span>
+    </div>
+  </div>
+
+  <!-- Start Menu (Hidden by default) -->
+  <div id="start-menu" class="hidden">
+    <div class="menu-header">TamimUI Apps</div>
+    <div class="app-grid">
+      <div class="app-item" onclick="openApp('File Manager')">📁<br>Files</div>
+      <div class="app-item" onclick="openApp('Browser')">🌐<br>Browser</div>
+      <div class="app-item" onclick="openApp('Terminal')">⌨️<br>Terminal</div>
+      <div class="app-item" onclick="openApp('Settings')">⚙️<br>Settings</div>
+    </div>
+    <div class="menu-footer">
+      <span>Tamim</span>
+      <button onclick="alert('Power Menu')">⏻</button>
+    </div>
+  </div>
+
+  <!-- Taskbar (Windows 11 Centered Style) -->
+  <div id="taskbar">
+    <div class="taskbar-center">
+      <button id="start-btn" title="Start" onclick="toggleMenu()">⊞</button>
+      <button class="task-icon" title="Files" onclick="openApp('File Manager')">📁</button>
+      <button class="task-icon" title="Browser" onclick="openApp('Browser')">🌐</button>
+      <button class="task-icon" title="Terminal" onclick="openApp('Terminal')">⌨️</button>
+    </div>
+    <div class="taskbar-right">
+      <span id="clock">00:00</span>
+    </div>
+  </div>
+
+  <script src="control.js"></script>
+</body>
+</html>
